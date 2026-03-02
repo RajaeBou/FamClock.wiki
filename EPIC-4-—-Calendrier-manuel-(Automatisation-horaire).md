@@ -134,3 +134,33 @@ Afin d’ignorer temporairement le planning automatique.
 - Si `manualOverride = false` → le planning reprend automatiquement
 
 ---
+##  US-4.6 — Gestion d’un slot manquant avant un créneau
+
+### Description
+En tant que système  
+Je veux détecter qu’une règle planifiée pointe vers un slot supprimé ou inexistant  
+Afin d’éviter un changement automatique incohérent.
+
+### Règle
+Si une règle doit démarrer dans moins de **6 heures**  
+et que le `slotId` associé n’existe plus dans la configuration des slots, alors :
+
+1. La règle est marquée **INACTIVE / INVALID**
+2. Le membre est basculé vers un **slot de secours** (ex : `Maison` ou `Autre`)
+3. Une **notification** est envoyée au parent
+4. Un message est affiché dans l’application pour corriger la configuration
+
+### Critères d’acceptation
+- Vérification automatique régulière (ex : toutes les 30 minutes)
+- Si `startTime - now <= 6h` et `slotId` inexistant :
+  - ne pas exécuter la règle
+  - appliquer le slot de secours
+  - créer une notification :  
+    "Créneau de Léa à 08:00 impossible : le lieu 'Stage' n’est plus sur l’horloge."
+- Le parent peut corriger en :
+  - remettant le lieu dans un slot, ou
+  - modifiant la règle vers un slot existant
+
+### Slot de secours (fallback)
+- Par défaut : `Maison`
+- Si `Maison` n’existe pas : utiliser le slot `Autre`
