@@ -1,4 +1,4 @@
-#  EPIC 4 — Intégration Outlook & Google Calendar
+#  EPIC 5 — Intégration Outlook & Google Calendar
 
 ##  Objectif
 
