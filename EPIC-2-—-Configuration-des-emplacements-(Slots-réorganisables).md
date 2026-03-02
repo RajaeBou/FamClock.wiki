@@ -1,4 +1,4 @@
-#  EPIC 3 — Configuration des emplacements (Slots réorganisables)
+#  EPIC 2 — Configuration des emplacements (Slots réorganisables)
 
 ##  Objectif
 
@@ -37,7 +37,7 @@ Ces angles ne sont pas visibles par les parents.
 
 ---
 
-#  US-3.1 — Afficher les 6 emplacements configurables
+#  US-2.1 — Afficher les 6 emplacements configurables
 
 ## Description
 
@@ -55,7 +55,7 @@ Afin de comprendre l’organisation actuelle des lieux.
 
 ---
 
-#  US-3.2 — Réorganiser les lieux via glisser-déposer
+#  US-2.2 — Réorganiser les lieux via glisser-déposer
 
 ## Description
 
@@ -73,7 +73,7 @@ Afin d’adapter l’horloge à nos besoins.
 
 ---
 
-#  US-3.3 — Ajouter ou remplacer un lieu
+#  US-2.3 — Ajouter ou remplacer un lieu
 
 ## Description
 
@@ -90,7 +90,7 @@ Afin d’adapter l’horloge à l’évolution des besoins.
 
 ---
 
-#  US-3.4 — Générer les instructions physiques
+#  US-2.4 — Générer les instructions physiques
 
 ## Description
 
@@ -109,7 +109,7 @@ Afin de placer correctement les pièces puzzle sur l’horloge.
 
 ---
 
-#  US-3.5 — Conversion slot → angle (Système)
+#  US-2.5 — Conversion slot → angle (Système)
 
 ## Description
 
