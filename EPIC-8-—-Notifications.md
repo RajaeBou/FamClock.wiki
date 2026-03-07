@@ -24,7 +24,7 @@ Les notifications doivent être simples, compréhensibles et non techniques.
 
 ---
 
-#  US-6.1 — Activer ou désactiver les notifications
+#  US-8.1 — Activer ou désactiver les notifications
 
 ## Description
 
@@ -41,7 +41,7 @@ Afin de contrôler les alertes reçues.
 
 ---
 
-#  US-6.2 — Notification avant un créneau manuel
+#  US-8.2 — Notification avant un créneau manuel
 
 ## Description
 
@@ -64,7 +64,7 @@ Afin d’anticiper le déplacement d’un membre.
 
 ---
 
-#  US-6.3 — Notification événement calendrier externe
+#  US-8.3 — Notification événement calendrier externe
 
 ## Description
 
@@ -84,7 +84,7 @@ Afin de savoir que le statut a changé automatiquement.
 
 ---
 
-#  US-6.4 — Notification en cas de slot inexistant
+#  US-8.4 — Notification en cas de slot inexistant
 
 ## Description
 
@@ -104,7 +104,7 @@ Afin de corriger la configuration.
 
 ---
 
-#  US-6.5 — Notification horloge hors ligne (optionnel)
+#  US-8.5 — Notification horloge hors ligne (optionnel)
 
 ## Description
 
