@@ -1,6 +1,6 @@
- EPIC 6 — Notifications
+ EPIC 8 — Notifications
 
-#  EPIC 6 — Notifications
+#  EPIC 8 — Notifications
 
 ##  Objectif
 
